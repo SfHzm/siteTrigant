@@ -18,7 +18,7 @@ function App() {
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
           <Route path="/histoire" element={<Histoire />} />
-          <Route path="/evenements" element={<Evenements />} />
+          <Route path="/evenements-professionnels" element={<Evenements />} />
           <Route path="/mariage" element={<Mariage />} />
           <Route path="/mentionslegales" element={<MentionsLegales />} />
           <Route path="/contact" element={<Contact />} />
