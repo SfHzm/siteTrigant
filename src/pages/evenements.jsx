@@ -8,10 +8,7 @@ import vigne_gauche from "@/assets/decorations/vigne_gauche_rotate.png";
 import vigne_droite from "@/assets/decorations/vigne_droite_rotate.png";
 import Carousel from "@/components/carousel";
 import slides from "@/data/slidesEspacesEvenement.json";
-import {
-  CarTaxiFront,
-  TrainFront,
-} from "lucide-react";
+import { CarTaxiFront, TrainFront } from "lucide-react";
 import separateur from "@/assets/decorations/separateur.png";
 import Galerie from "@/components/galerie";
 
@@ -101,36 +98,43 @@ export default function Evenements() {
       <div className="flex flex-col w-[90vw] mx-auto mb-[var(--space-small)] md:mb-[var(--space-small-md)] lg:mb-[var(--space-small-lg)] gap-6 md:gap-8">
         <h1 className="title">Vos évènements professionnels</h1>
 
-        <div className="flex flex-col gap-6 md:gap-8 w-full md:w-fit mx-auto">
-          <div className="text-center flex flex-col md:flex-row justify-center md:justify-start items-center gap-4 md:gap-8 lg:gap-20">
+        <div className="flex flex-col gap-6 md:gap-8 w-full lg:w-fit mx-auto">
+          <div className="text-center flex flex-col lg:flex-row justify-center lg:justify-start items-center gap-8 lg:gap-10 xl:gap-20">
             <img
               src={imgProfessionnels}
               alt="Présentation des espaces de réception pour les évènements professionnels"
-              className="w-full md:w-[38vw] lg:w-[27vw] h-auto"
+              className="w-full md:w-[70vw] lg:w-[38vw] xl:w-[27vw] h-auto"
             />
-            <ul
-              className="flex flex-col text-text text-left text-lg md:text-xl lg:text-3xl font-artemisia gap-y-3 md:gap-y-4 w-full list-inside md:list-outside pl-0 md:pl-10 md:w-auto md:mt-[2vh]"
-              style={{ listStyleImage: "url(decorations/sparkle.svg)" }}
-            >
-              {optionsEvenements.map((option, index) => (
-                <li key={index}>{option}</li>
-              ))}
-            </ul>
-          </div>
 
-          <div className="flex flex-col gap-4 md:gap-2 w-full md:w-fit">
-            <div className="flex items-center gap-3">
-              <TrainFront size={35} stroke="#ccac60" className="shrink-0" />
-              <p className="text-text font-artemisia-bold text-base md:text-xl">
-                20 minutes en tram de la gare de Bordeaux Saint-Jean
-              </p>
-            </div>
+            <div className="flex flex-col md:items-start h-full w-full md:w-[70vw] lg:w-fit gap-8 md:gap-12 lg:gap-10 xl:gap-20">
+              <ul
+                className="flex flex-col text-text text-left text-lg md:text-xl xl:text-2xl font-artemisia gap-y-3 md:gap-y-4 w-full list-inside lg:list-outside pl-0 lg:pl-10 lg:w-auto"
+                style={{ listStyleImage: "url(decorations/sparkle.svg)" }}
+              >
+                {optionsEvenements.map((option, index) => (
+                  <li key={index}>{option}</li>
+                ))}
+              </ul>
 
-            <div className="flex items-center gap-3">
-              <CarTaxiFront size={35} stroke="#ccac60" className="shrink-0" />
-              <p className="text-text font-artemisia-bold text-base md:text-xl">
-                15 minutes en voiture de l'aéroport de Bordeaux-Mérignac
-              </p>
+              <div className="flex flex-col gap-4 w-full lg:w-fit">
+                <div className="flex items-center gap-3">
+                  <TrainFront size={30} stroke="#808080" className="shrink-0" />
+                  <p className="text-text text-left font-artemisia text-lg md:text-xl xl:text-2xl">
+                    20 min en tram de la gare de Bordeaux
+                  </p>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <CarTaxiFront
+                    size={30}
+                    stroke="#808080"
+                    className="shrink-0"
+                  />
+                  <p className="text-text text-left font-artemisia text-lg md:text-xl xl:text-2xl">
+                    15 min en voiture de l'aéroport de Bordeaux
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
