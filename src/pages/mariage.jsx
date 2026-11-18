@@ -121,7 +121,7 @@ export default function Mariage() {
             >
               {/*es */}
               <li>Salle de réception « l’Orangerie » de 225m2</li>
-              <li>3 salons de 35m2</li>
+              <li>2 salons de 35m2</li>
               <li>Véranda/ un jardin d’hiver de 40m2</li>
               <li>Vestibule de 40m2</li>
             </ul>
