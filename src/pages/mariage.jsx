@@ -35,6 +35,7 @@ import chambre6 from "../assets/images/galerieMariage/chambre6.jpg";
 import chambre8 from "../assets/images/galerieMariage/chambre8-PMR1.jpg";
 import chambre8_2 from "../assets/images/galerieMariage/chambre8-PMR2.jpg";
 import { useState } from "react";
+import Hebergements from "../components/hebergements";
 
 export default function Mariage() {
   const [imageLoaded, setImageLoaded] = useState(false);
@@ -89,6 +90,8 @@ export default function Mariage() {
         <h1 className="title">Nos formules</h1>
         <Carousel slides={formules} />
       </div>
+
+      <Hebergements />
 
       <div className="items-center flex flex-col">
         <img
