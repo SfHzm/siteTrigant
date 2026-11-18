@@ -3,7 +3,7 @@ import LoadingSpinner from "../components/LoadingSpinner";
 import mainImg from "../assets/images/pelouse.png";
 import PresentationPage from "../components/presentationPage";
 import Carousel from "../components/carousel";
-import slides from "../data/slidesEspaces.json";
+import slides from "../data/slidesEspacesMariage.json";
 import formules from "../data/formulesMariage.json";
 import Galerie from "../components/galerie";
 import separateur from "../assets/decorations/separateur.png";

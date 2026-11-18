@@ -2,7 +2,7 @@
   {
     "image": "/images/orangerie.jpg",
     "title": "L’ORANGERIE",
-    "text": "Spacieuse et lumineuse, l’Orangerie de 225 m² offre un cadre élégant et modulable pour accueillir votre cocktail, votre dîner et votre soirée. \n L’Orangerie accueille jusqu’à 150 personnes assises en un seul lieu et jusqu’à 220 personnes en format cocktail.",
+    "text": "Spacieuse et lumineuse, l’Orangerie de 235 m² offre un cadre élégant et modulable pour accueillir vos évènements. \n L’Orangerie accueille jusqu’à 150 personnes assises en un seul lieu et jusqu’à 220 personnes en format cocktail.",
     "variant": "shadowTLeft"
   },
   {
@@ -26,13 +26,13 @@
   {
     "image": "/images/pelouse.jpg",
     "title": "LA GRANDE PELOUSE",
-    "text": "Le parc se compose d’une grande prairie, de bosquets fleuris et d’arbres centenaires. \nFace à la superbe façade du Château, la vaste pelouse de 4 000 m² accueillera votre cocktail de mariage.",
+    "text": "Le parc se compose d’une grande prairie, de bosquets fleuris et d’arbres centenaires. \nFace à la superbe façade du Château, la vaste pelouse de 4 000 m² accueillera votre cocktail.",
     "variant": "gold-bar"
   },
   {
-    "image": "/images/cour.jpg",
+    "image": "/images/cour_vue_aerienne.webp",
     "title": "LA COUR INTÉRIEURE",
-    "text": "La cour intérieure de 500 m² offre un havre de fraicheur. \n Arborée, soigneusement paysagée et agrémentée d’une pelouse verdoyante, elle accueillera votre cocktail ou votre brunch dans une atmosphère élégante et conviviale.",
+    "text": "La cour intérieure de 500 m² offre un havre de fraicheur. \n Arborée, soigneusement paysagée et agrémentée d’une pelouse verdoyante, elle accueillera votre cocktail dans une atmosphère élégante et conviviale.",
     "variant": "shadowRight"
   }
 ]
