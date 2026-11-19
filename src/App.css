@@ -13,7 +13,6 @@
   src: url("./assets/fonts/gfs_artemisia/GFSArtemisiaBold.ttf");
 }
 
-
 @theme trigantTheme {
   --color-bg: #ffffff;
   --color-title: #666;
@@ -167,4 +166,62 @@ body {
   .other-title {
     font-size: 1.5rem;
   }
+}
+
+/* Scrollbar petite */
+/* Scrollbar thin adaptée au thème */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(from var(--muted) h s l / 0.7)
+    hsl(from var(--background) h s l);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: hsl(from var(--background) h s l / 0.9);
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: hsl(from var(--muted) h s l / 0.85);
+  border: 2px solid transparent;
+  border-radius: 9999px;
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: hsl(from var(--muted-foreground) h s l / 0.45);
+  background-clip: content-box;
+}
+
+.scrollbar-table {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(from var(--muted-foreground) h s l / 0.35)
+    hsl(from var(--background) h s l / 0.35);
+  scrollbar-gutter: stable;
+}
+
+.scrollbar-table::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.scrollbar-table::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 9999px;
+}
+
+.no-scrollbar,
+.carousel {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar,
+.carousel::-webkit-scrollbar {
+  display: none;
 }

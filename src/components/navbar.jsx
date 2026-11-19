@@ -5,10 +5,11 @@ import pessacLogoBlanc from "../assets/logo/LogoPessacBlanc.png";
 import pessacLogoNoir from "../assets/logo/LogoPessacNoir.png";
 import "./navbar.scss";
 import { Link, useLocation } from "react-router-dom";
+import { ArrowUp } from "lucide-react";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false); // Ajouté
+  const [scrolled, setScrolled] = useState(false);
 
   const dropdownRef = useRef(null);
   const location = useLocation();
@@ -73,7 +74,7 @@ export default function Navbar() {
           </label>
           <ul
             tabIndex="0"
-            className={`menu bg-menu absolute top-0 text-white-text divide-y-1 divide-white-text font-artemisia text-sm w-50 py-12 items-center my-slide-menu md:w-[40vw] md:h-fit md:text-lg lg:w-70 lg:py-20
+            className={`menu bg-menu absolute top-0 text-white-text divide-y-1 divide-white-text font-artemisia text-sm w-50 h-fit py-12 items-center my-slide-menu md:w-[40vw] md:h-fit md:text-lg lg:w-70 lg:py-20
               ${menuOpen ? "open" : "closed"}`}
             style={{ zIndex: 60 }}
           >
@@ -104,15 +105,27 @@ export default function Navbar() {
             >
               MARIAGES
             </Link>
-             <Link
+
+            <Link
               to="/evenements-professionnels"
               className={`link-container ${
                 location.pathname === "/evenements-professionnels" ? "text-accent-gold" : ""
               }`}
               onClick={() => setMenuOpen(false)}
             >
-              ÉVÈNEMENTS PROFESSIONNELS
+              ÉVÉNEMENTS PROFESSIONNELS
             </Link>
+
+            {/* Bouton CTA séparé des liens */}
+            <div className="w-full flex justify-center mt-8 mb-2 !border-t-0">
+              <Link
+                to="/contact"
+                onClick={() => setMenuOpen(false)}
+                className="inline-block font-artemisia-bold text-sm md:text-base tracking-wide border-2 border-accent-gold text-accent-gold bg-transparent hover:bg-accent-gold/15 active:bg-accent-gold/25 py-2.5 px-7 rounded-md transition-colors duration-300"
+              >
+                Nous contacter
+              </Link>
+            </div>
           </ul>
         </div>
       </div>
@@ -134,6 +147,15 @@ export default function Navbar() {
           />
         </Link>
       </div>
+
+      {scrolled && (
+        <div
+          className="navbar-end right-10 bottom-10 fixed w-fit border-white/20 bg-accent-gold text-white rounded-full p-1.5 cursor-pointer hover:bg-white/90 hover:text-accent-gold border-2 hover:border-accent-gold transition-colors duration-300"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+        >
+          <ArrowUp />
+        </div>
+      )}
     </div>
   );
 }
