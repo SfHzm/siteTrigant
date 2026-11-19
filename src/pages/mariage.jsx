@@ -3,7 +3,7 @@ import LoadingSpinner from "../components/LoadingSpinner";
 import mainImg from "../assets/images/pelouse.png";
 import PresentationPage from "../components/presentationPage";
 import Carousel from "../components/carousel";
-import slides from "../data/slidesEspaces.json";
+import slides from "../data/slidesEspacesMariage.json";
 import formules from "../data/formulesMariage.json";
 import Galerie from "../components/galerie";
 import separateur from "../assets/decorations/separateur.png";
@@ -35,9 +35,18 @@ import chambre6 from "../assets/images/galerieMariage/chambre6.jpg";
 import chambre8 from "../assets/images/galerieMariage/chambre8-PMR1.jpg";
 import chambre8_2 from "../assets/images/galerieMariage/chambre8-PMR2.jpg";
 import { useState } from "react";
+import Hebergements from "../components/hebergements";
+import ChiffresDomaine from "../components/chiffres_domaine";
 
 export default function Mariage() {
   const [imageLoaded, setImageLoaded] = useState(false);
+
+  const buttons = [
+    {
+      label: "En savoir +",
+      link: "/contact",
+    },
+  ];
 
   const images = [
     pelouse,
@@ -87,8 +96,10 @@ export default function Mariage() {
 
       <div className="mt-[var(--space-small)] md:[var(--space-small-md)]">
         <h1 className="title">Nos formules</h1>
-        <Carousel slides={formules} />
+        <Carousel slides={formules} buttons={buttons} />
       </div>
+
+      <Hebergements />
 
       <div className="items-center flex flex-col">
         <img
@@ -98,61 +109,7 @@ export default function Mariage() {
         />
       </div>
 
-      <div>
-        <h1 className="title px-4">Le Domaine en Quelques Chiffres</h1>
-
-        <div className="md:flex">
-          <div className="border-2 border-accent-gold rounded-[20px] w-[90vw] mt-[var(--space-small)] mx-auto flex flex-col items-center md:w-[44vw] lg:w-[35vw]">
-            <h2
-              className="mini-title other-title"
-              style={{ paddingTop: "2vh" }}
-            >
-              Dans le Château
-            </h2>
-            <ul
-              className="list-disc list-inside mini-text"
-              style={{
-                paddingTop: "2vh",
-                width: "80%",
-                margin: "0 auto",
-                paddingBottom: "2vh",
-                textAlign: "left",
-              }}
-            >
-              {/*es */}
-              <li>Salle de réception « l’Orangerie » de 225m2</li>
-              <li>2 salons de 35m2</li>
-              <li>Véranda/ un jardin d’hiver de 40m2</li>
-              <li>Vestibule de 40m2</li>
-            </ul>
-          </div>
-
-          <div className="border-2 border-accent-gold rounded-[20px] w-[90vw] mt-[var(--space-small)] mx-auto flex flex-col items-center md:w-[44vw] lg:w-[35vw]">
-            <h2
-              className="mini-title other-title"
-              style={{ paddingTop: "2vh" }}
-            >
-              À l'extérieur
-            </h2>
-            <ul
-              className="list-disc list-inside mini-text"
-              style={{
-                paddingTop: "2vh",
-                width: "80%",
-                margin: "0 auto",
-                paddingBottom: "2vh",
-                textAlign: "left",
-              }}
-            >
-              <li>Propriété de 7 hectares</li>
-              <li>Parc de 3,5 hectares</li>
-              <li>Pelouse de 4000m2</li>
-              <li>Cour intérieure arborée de 500m2</li>
-              <li>Vignoble de 3,5 hectares</li>
-            </ul>
-          </div>
-        </div>
-      </div>
+      <ChiffresDomaine />
 
       <div className="mt-[var(--space-small)] lg:mt-[var(--space-big-lg)] lg:mb-[var(--space-small)]">
         <h1 className="title">Galerie Photos</h1>

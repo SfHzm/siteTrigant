@@ -3,10 +3,15 @@ import ImageAccueil from "../components/ImageAccueil";
 import LoadingSpinner from "../components/LoadingSpinner";
 import { useForm } from "@formspree/react";
 import { useEffect, useState } from "react";
+import { useLocation } from "react-router-dom";
 
 export default function Contact() {
   // Votre ID de formulaire Formspree
   const [state, handleSubmit, reset] = useForm("mldpoldj");
+
+  // message perso,nnalisé si clic depuis formule dans mariage
+  const location = useLocation();
+  const message = location.state?.message || "";
 
   // Nouvel état pour gérer l'affichage du message de succès
   const [showSuccessMessage, setShowSuccessMessage] = useState(false);
@@ -130,6 +135,7 @@ export default function Contact() {
                 type="text"
                 id="subject"
                 name="subject"
+                defaultValue={message}
                 required
                 className={inputStyle}
                 disabled={state.submitting}
