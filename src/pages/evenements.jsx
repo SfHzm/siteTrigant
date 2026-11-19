@@ -20,6 +20,7 @@ import tables from "../assets/images/galerieMariage/tables.jpg";
 import vueAerienne1 from "../assets/images/galerieMariage/vueAerienne1.jpg";
 import vueAerienne2 from "../assets/images/galerieMariage/vueAerienne2.jpg";
 import allee from "../assets/images/galerieMariage/allee.jpg";
+import bouteilles from "../assets/images/galerieMariage/bouteilles-chais.jpg";
 import cuisine from "../assets/images/galerieMariage/cuisine.jpg";
 import chambre1_large from "../assets/images/galerieMariage/chambre1-large.jpg";
 import chambre1_lit from "../assets/images/galerieMariage/chambre1-lit.jpg";
@@ -68,6 +69,7 @@ export default function Evenements() {
     vueAerienne2,
     soiree,
     allee,
+    bouteilles,
     cuisine,
     chambre1_large,
     chambre1_lit,
