@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import PopUp from "./popup";
+import { Link } from "react-router-dom";
 
-export default function Carousel({ slides }) {
+export default function Carousel({ slides, buttons }) {
   const carouselRef = useRef(null);
   const timeoutRef = useRef(null);
   const isClickScrolling = useRef(false);
@@ -10,9 +11,9 @@ export default function Carousel({ slides }) {
   const [numVisible, setNumVisible] = useState(1);
   const [showPopUp, setShowPopUp] = useState(false);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
-  
+
   // Tableau de toutes les images du carousel
-  const imagesList = slides.map(slide => slide.image);
+  const imagesList = slides.map((slide) => slide.image);
 
   const length = slides.length;
 
@@ -114,7 +115,7 @@ export default function Carousel({ slides }) {
           <div
             key={index}
             id={`slide${index}`}
-            className="carousel-item relative flex flex-col items-center w-full md:w-1/2 lg:w-1/3"
+            className="carousel-item relative flex flex-col items-center self-stretch w-full md:w-1/2 lg:w-1/3"
           >
             {/* Image */}
             {slide.variant === "shadowTLeft" ? (
@@ -217,16 +218,16 @@ export default function Carousel({ slides }) {
                 }}
                 className="hover:opacity-90 transition-opacity"
               >
-                <img 
-                  src={slide.image} 
-                  alt={slide.title} 
-                  className="w-70 h-40 cursor-pointer" 
+                <img
+                  src={slide.image}
+                  alt={slide.title}
+                  className="w-70 h-40 cursor-pointer"
                 />
               </button>
             )}
 
             {/* Texte */}
-            <div className="w-[85vw] flex flex-col justify-center items-center mb-[8vh] md:w-80 md:mb-[7.5vh]">
+            <div className="w-[85vw] flex flex-col flex-1 justify-start items-center mb-[8vh] md:w-80 md:mb-[7.5vh]">
               <h2 className="mini-title">{slide.title}</h2>
               {slide.soustitle && (
                 <p className="sousTitle">{slide.soustitle}</p>
@@ -234,6 +235,22 @@ export default function Carousel({ slides }) {
               <div className="mini-text" style={{ whiteSpace: "pre-line" }}>
                 <ReactMarkdown>{slide.text}</ReactMarkdown>
               </div>
+              {buttons && buttons.length > 0 && (
+                <div className="mt-auto pt-6">
+                  {buttons.map((button, btnIndex) => (
+                    <Link
+                      key={btnIndex}
+                      to={button.link}
+                      state={{
+                        message: "Demande de renseignements pour formule '" + slide.formulaire + "'",
+                      }}
+                      className="inline-block font-artemisia-bold border-2 border-accent-gold text-accent-gold hover:bg-accent-gold hover:text-white py-2 px-4 rounded-md hover:bg-accent-gold-hover transition-colors"
+                    >
+                      {button.label}
+                    </Link>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
         ))}
@@ -253,8 +270,8 @@ export default function Carousel({ slides }) {
       </div>
 
       {/* PopUp pour les images */}
-      <PopUp 
-        showPopUp={showPopUp} 
+      <PopUp
+        showPopUp={showPopUp}
         closePopUp={() => setShowPopUp(false)}
         images={imagesList}
         currentImageIndex={currentImageIndex}

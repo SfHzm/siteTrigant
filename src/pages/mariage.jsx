@@ -40,6 +40,14 @@ import Hebergements from "../components/hebergements";
 export default function Mariage() {
   const [imageLoaded, setImageLoaded] = useState(false);
 
+
+  const buttons = [
+    {
+      label: "En savoir +",
+      link: "/contact"
+    }
+  ]
+
   const images = [
     pelouse,
     toast,
@@ -88,7 +96,7 @@ export default function Mariage() {
 
       <div className="mt-[var(--space-small)] md:[var(--space-small-md)]">
         <h1 className="title">Nos formules</h1>
-        <Carousel slides={formules} />
+        <Carousel slides={formules} buttons={buttons} />
       </div>
 
       <Hebergements />
