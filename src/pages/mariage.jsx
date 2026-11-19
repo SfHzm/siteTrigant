@@ -34,6 +34,7 @@ import chambre5 from "../assets/images/galerieMariage/chambre5.jpg";
 import chambre6 from "../assets/images/galerieMariage/chambre6.jpg";
 import chambre8 from "../assets/images/galerieMariage/chambre8-PMR1.jpg";
 import chambre8_2 from "../assets/images/galerieMariage/chambre8-PMR2.jpg";
+import bouteilles from "../assets/images/galerieMariage/bouteilles-chais.jpg";
 import { useState } from "react";
 import Hebergements from "../components/hebergements";
 import ChiffresDomaine from "../components/chiffres_domaine";
@@ -62,6 +63,7 @@ export default function Mariage() {
     vueAerienne2,
     vueAerienne1,
     allee,
+    bouteilles,
     cuisine,
     chambre1_large,
     chambre1_lit,
