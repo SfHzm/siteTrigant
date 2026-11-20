@@ -98,7 +98,7 @@ export default function Evenements() {
       <PresentationPage page="professionnel" />
 
       <div className="flex flex-col w-[90vw] mx-auto mb-[var(--space-small)] md:mb-[var(--space-small-md)] lg:mb-[var(--space-small-lg)] gap-6 md:gap-8">
-        <h1 className="title">Vos évènements professionnels</h1>
+        <h1 className="title">Vos événements professionnels</h1>
 
         <div className="flex flex-col gap-6 md:gap-8 w-full lg:w-fit mx-auto">
           <div className="text-center flex flex-col lg:flex-row justify-center lg:justify-start items-center gap-8 lg:gap-10 xl:gap-20">
