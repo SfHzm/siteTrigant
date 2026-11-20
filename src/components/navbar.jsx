@@ -106,6 +106,16 @@ export default function Navbar() {
               MARIAGES
             </Link>
 
+            <Link
+              to="/evenements-professionnels"
+              className={`link-container ${
+                location.pathname === "/evenements-professionnels" ? "text-accent-gold" : ""
+              }`}
+              onClick={() => setMenuOpen(false)}
+            >
+              ÉVÉNEMENTS PROFESSIONNELS
+            </Link>
+
             {/* Bouton CTA séparé des liens */}
             <div className="w-full flex justify-center mt-8 mb-2 !border-t-0">
               <Link
