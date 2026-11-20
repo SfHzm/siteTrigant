@@ -113,7 +113,7 @@ export default function Navbar() {
               }`}
               onClick={() => setMenuOpen(false)}
             >
-              ÉVÉNEMENTS PROFESSIONNELS
+              ÉVÈNEMENTS PROFESSIONNELS
             </Link>
 
             {/* Bouton CTA séparé des liens */}
