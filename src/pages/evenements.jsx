@@ -18,7 +18,8 @@ import buffet from "../assets/images/galerieMariage/buffet.jpg";
 import cour_nuit from "../assets/images/galerieMariage/cour_nuit.jpg";
 import tables from "../assets/images/galerieMariage/tables.jpg";
 import vueAerienne1 from "../assets/images/galerieMariage/vueAerienne1.jpg";
-import vueAerienne2 from "../assets/images/galerieMariage/vueAerienne2.jpg";
+import vueAerienne2 from "../assets/images/ChateauEvenements.jpg";
+import facade from "../assets/images/galerieMariage/façade.jpg";
 import allee from "../assets/images/galerieMariage/allee.jpg";
 import bouteilles from "../assets/images/galerieMariage/bouteilles-chais.jpg";
 import cuisine from "../assets/images/galerieMariage/cuisine.jpg";
@@ -39,6 +40,8 @@ import reunion from "../assets/images/galerieEvenements/reunion.webp";
 import soiree from "../assets/images/galerieEvenements/soiree.webp";
 import vignes from "../assets/images/galerieEvenements/vignes.webp";
 import tables2 from "../assets/images/galerieEvenements/tables.webp";
+import vignoble from "../assets/images/galerieMariage/vignoble.jpg";
+import panier from "../assets/images/galerieMariage/panier.jpg";
 import ChiffresDomaine from "../components/chiffres_domaine";
 import Hebergements from "../components/hebergements";
 
@@ -67,9 +70,12 @@ export default function Evenements() {
     tables,
     vignes,
     vueAerienne2,
+    facade,
     soiree,
     allee,
+    panier,
     bouteilles,
+    vignoble,
     cuisine,
     chambre1_large,
     chambre1_lit,
