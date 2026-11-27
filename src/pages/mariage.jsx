@@ -36,7 +36,7 @@ import chambre6 from "../assets/images/galerieMariage/chambre6.jpg";
 import chambre8 from "../assets/images/galerieMariage/chambre8-PMR1.jpg";
 import chambre8_2 from "../assets/images/galerieMariage/chambre8-PMR2.jpg";
 import bouteilles from "../assets/images/galerieMariage/bouteilles-chais.jpg";
-import vignoble from "../assets/images/galerieMariage/vignoble.jpg";
+import vignoble from "../assets/images/galerieMariage/Vignoble.jpg";
 import panier from "../assets/images/galerieMariage/panier.jpg";
 import { useState } from "react";
 import Hebergements from "../components/hebergements";

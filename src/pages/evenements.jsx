@@ -40,7 +40,7 @@ import reunion from "../assets/images/galerieEvenements/reunion.webp";
 import soiree from "../assets/images/galerieEvenements/soiree.webp";
 import vignes from "../assets/images/galerieEvenements/vignes.webp";
 import tables2 from "../assets/images/galerieEvenements/tables.webp";
-import vignoble from "../assets/images/galerieMariage/vignoble.jpg";
+import vignoble from "../assets/images/galerieMariage/Vignoble.jpg";
 import panier from "../assets/images/galerieMariage/panier.jpg";
 import ChiffresDomaine from "../components/chiffres_domaine";
 import Hebergements from "../components/hebergements";
