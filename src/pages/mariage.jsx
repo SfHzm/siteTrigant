@@ -19,7 +19,8 @@ import cour_nuit from "../assets/images/galerieMariage/cour_nuit.jpg";
 import tables from "../assets/images/galerieMariage/tables.jpg";
 import dance from "../assets/images/galerieMariage/dance.jpg";
 import vueAerienne1 from "../assets/images/galerieMariage/vueAerienne1.jpg";
-import vueAerienne2 from "../assets/images/galerieMariage/vueAerienne2.jpg";
+import vueAerienne2 from "../assets/images/ChateauEvenements.jpg";
+import facade from "../assets/images/galerieMariage/façade.jpg";
 import allee from "../assets/images/galerieMariage/allee.jpg";
 import cuisine from "../assets/images/galerieMariage/cuisine.jpg";
 import chambre1_large from "../assets/images/galerieMariage/chambre1-large.jpg";
@@ -35,6 +36,8 @@ import chambre6 from "../assets/images/galerieMariage/chambre6.jpg";
 import chambre8 from "../assets/images/galerieMariage/chambre8-PMR1.jpg";
 import chambre8_2 from "../assets/images/galerieMariage/chambre8-PMR2.jpg";
 import bouteilles from "../assets/images/galerieMariage/bouteilles-chais.jpg";
+import vignoble from "../assets/images/galerieMariage/vignoble.jpg";
+import panier from "../assets/images/galerieMariage/panier.jpg";
 import { useState } from "react";
 import Hebergements from "../components/hebergements";
 import ChiffresDomaine from "../components/chiffres_domaine";
@@ -61,9 +64,12 @@ export default function Mariage() {
     tables,
     dance,
     vueAerienne2,
+    facade,
     vueAerienne1,
     allee,
+    panier,
     bouteilles,
+    vignoble,
     cuisine,
     chambre1_large,
     chambre1_lit,
